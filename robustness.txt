@@ -1,0 +1,12 @@
+letter mapping vs HELM exact_match, disagreeing items per model: {'anthropic_claude-sonnet-4-6': 1, 'freedomintelligence_acegpt-v2-70b-chat': 1, 'meta_llama-4-scout-17b-16e-instruct': 4, 'tiiuae_falcon3-10b-instruct': 5}
+jury 1: 148 items; jury 2 (no shared model): 144 items; in both: 133; same option chosen: 133
+model                                 EM jury-1 set  EM jury-2 set  leave-one-out n     EM
+arabicai_llm-x-2026-06-07                     0.818          0.826              128  0.828
+arabicai_llm_x                                0.736          0.729              128  0.727
+arabicai_llm_s                                0.635          0.632              128  0.633
+local_incept-arabic-1                         0.128          0.139              131  0.122
+anthropic_claude-opus-4-7                     0.000          0.028              128  0.016
+openai_gpt-5.4-2026-03-05                     0.000          0.000              128  0.000
+meta_llama-3.3-70b-instruct-turbo             0.142          0.083              131  0.076
+tiiuae_falcon3-7b-instruct                    0.182          0.201              132  0.189
+inceptionai_jais-adapted-7b-chat              0.203          0.181              133  0.165
