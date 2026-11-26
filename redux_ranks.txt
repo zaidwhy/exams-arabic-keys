@@ -1,0 +1,42 @@
+HELM Arabic v2.2.0 mean of 7 columns, EXAMS column re-scored with Arabic_EXAMS-Redux keys
+Arabic.AI LLM-X (2026-06-07)               mean 0.919 rank  1 -> 0.881 rank  3 | EXAMS 0.849 -> 0.577
+incept-arabic-1                            mean 0.883 rank  2 -> 0.910 rank  1 | EXAMS 0.731 -> 0.917
+Arabic.AI LLM-X (Preview)                  mean 0.872 rank  3 -> 0.846 rank 10 | EXAMS 0.716 -> 0.529
+Claude 4.7 Opus                            mean 0.841 rank  4 -> 0.884 rank  2 | EXAMS 0.651 -> 0.957
+Gemini 2.5 Flash (thinking disabled)       mean 0.825 rank  5 -> 0.866 rank  5 | EXAMS 0.632 -> 0.917
+GPT-5.4 (2026-03-05)                       mean 0.825 rank  6 -> 0.867 rank  4 | EXAMS 0.630 -> 0.923
+Gemma 4 31B Instruct                       mean 0.823 rank  7 -> 0.865 rank  6 | EXAMS 0.617 -> 0.910
+GPT-5.1 (2025-11-13)                       mean 0.817 rank  8 -> 0.860 rank  7 | EXAMS 0.631 -> 0.926
+Claude 4.6 Sonnet                          mean 0.815 rank  9 -> 0.858 rank  8 | EXAMS 0.638 -> 0.938
+GPT-4.1 (2025-04-14)                       mean 0.814 rank 10 -> 0.854 rank  9 | EXAMS 0.624 -> 0.904
+Qwen3.5 397B A17B                          mean 0.802 rank 11 -> 0.842 rank 11 | EXAMS 0.622 -> 0.903
+Arabic.AI LLM-S                            mean 0.802 rank 12 -> 0.779 rank 26 | EXAMS 0.615 -> 0.454
+Qwen3 235B A22B Instruct 2507 FP8          mean 0.795 rank 13 -> 0.833 rank 12 | EXAMS 0.590 -> 0.852
+Gemini 2.5 Flash-Lite (thinking disabled)  mean 0.795 rank 14 -> 0.830 rank 14 | EXAMS 0.615 -> 0.859
+Llama 4 Maverick (17Bx128E) Instruct FP8   mean 0.791 rank 15 -> 0.829 rank 16 | EXAMS 0.602 -> 0.869
+GPT-5.4 mini (2026-03-17)                  mean 0.790 rank 16 -> 0.829 rank 15 | EXAMS 0.606 -> 0.885
+Mistral Large 3 (2512)                     mean 0.790 rank 17 -> 0.828 rank 17 | EXAMS 0.576 -> 0.845
+Claude 4.5 Haiku (20251001)                mean 0.788 rank 18 -> 0.830 rank 13 | EXAMS 0.594 -> 0.886
+Qwen3-Next 80B A3B Instruct                mean 0.784 rank 19 -> 0.821 rank 18 | EXAMS 0.608 -> 0.869
+DeepSeek v3.1                              mean 0.779 rank 20 -> 0.815 rank 19 | EXAMS 0.584 -> 0.840
+Cohere Labs Command A                      mean 0.777 rank 21 -> 0.806 rank 20 | EXAMS 0.629 -> 0.829
+Qwen2.5 Instruct Turbo (72B)               mean 0.769 rank 22 -> 0.803 rank 21 | EXAMS 0.588 -> 0.827
+GPT-4.1 mini (2025-04-14)                  mean 0.768 rank 23 -> 0.797 rank 22 | EXAMS 0.581 -> 0.780
+Llama 3.3 Instruct Turbo (70B)             mean 0.764 rank 24 -> 0.782 rank 24 | EXAMS 0.679 -> 0.802
+Llama 4 Scout (17Bx16E) Instruct           mean 0.756 rank 25 -> 0.786 rank 23 | EXAMS 0.600 -> 0.813
+AceGPT-v2-70B-Chat                         mean 0.747 rank 26 -> 0.780 rank 25 | EXAMS 0.566 -> 0.792
+Qwen3.5 9B                                 mean 0.731 rank 27 -> 0.761 rank 27 | EXAMS 0.580 -> 0.792
+Mistral Large (2411)                       mean 0.717 rank 28 -> 0.747 rank 28 | EXAMS 0.562 -> 0.772
+AceGPT-v2-32B-Chat                         mean 0.716 rank 29 -> 0.736 rank 29 | EXAMS 0.539 -> 0.676
+ALLaM-7B-Instruct-preview                  mean 0.708 rank 30 -> 0.736 rank 30 | EXAMS 0.550 -> 0.745
+GPT-4.1 nano (2025-04-14)                  mean 0.702 rank 31 -> 0.721 rank 31 | EXAMS 0.561 -> 0.697
+GPT-5.4 nano (2026-03-17)                  mean 0.682 rank 32 -> 0.705 rank 32 | EXAMS 0.506 -> 0.669
+Jais-adapted-70b-chat                      mean 0.674 rank 33 -> 0.694 rank 33 | EXAMS 0.531 -> 0.670
+Qwen2.5 Instruct Turbo (7B)                mean 0.660 rank 34 -> 0.680 rank 34 | EXAMS 0.445 -> 0.584
+Jais-family-30b-16k-chat                   mean 0.645 rank 35 -> 0.665 rank 35 | EXAMS 0.498 -> 0.632
+SILMA 9B                                   mean 0.643 rank 36 -> 0.660 rank 36 | EXAMS 0.514 -> 0.632
+AceGPT-v2-8B-Chat                          mean 0.638 rank 37 -> 0.651 rank 37 | EXAMS 0.512 -> 0.599
+Jais-adapted-13b-chat                      mean 0.599 rank 38 -> 0.610 rank 38 | EXAMS 0.470 -> 0.546
+Jais-adapted-7b-chat                       mean 0.531 rank 39 -> 0.538 rank 39 | EXAMS 0.387 -> 0.440
+Falcon3-10B-Instruct                       mean 0.424 rank 40 -> 0.428 rank 40 | EXAMS 0.322 -> 0.347
+Falcon3-7B-Instruct                        mean 0.375 rank 41 -> 0.379 rank 41 | EXAMS 0.291 -> 0.315
