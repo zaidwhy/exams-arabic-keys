@@ -1,0 +1,46 @@
+HELM items 537; found in Redux audit 537; same original options and key 535
+Redux changed keys: 180 | change sources: {'pass_b_cross_model_judge': 178, 'manual_review_contested': 2}
+overlap with 148: 143; 148 not changed by Redux: 5; Redux changes outside 148: 37
+
+model                                          EXAMS old  Redux old key on changed Redux key on changed
+arabicai_llm-x-2026-06-07                          0.849  0.577              0.833                0.028
+local_incept-arabic-1                              0.731  0.917              0.233                0.717
+arabicai_llm_x                                     0.716  0.529              0.739                0.072
+meta_llama-3.3-70b-instruct-turbo                  0.679  0.802              0.217                0.728
+anthropic_claude-opus-4-7                          0.651  0.957              0.022                0.944
+anthropic_claude-sonnet-4-6                        0.635  0.938              0.017                0.889
+google_gemini-2.5-flash-thinking-disabled          0.632  0.917              0.056                0.878
+openai_gpt-5.1-2025-11-13                          0.631  0.926              0.039                0.911
+openai_gpt-5.4-2026-03-05                          0.630  0.923              0.044                0.911
+cohere_command-a-03-2025                           0.629  0.829              0.133                0.789
+openai_gpt-4.1-2025-04-14                          0.624  0.904              0.044                0.878
+qwen_qwen3.5-397b-a17b-thinking-disabled           0.622  0.903              0.056                0.867
+google_gemma-4-31b-it-thinking-disabled            0.617  0.910              0.028                0.917
+arabicai_llm_s                                     0.615  0.454              0.633                0.089
+google_gemini-2.5-flash-lite-thinking-disabled     0.615  0.859              0.083                0.833
+qwen_qwen3-next-80b-a3b-instruct                   0.608  0.869              0.072                0.850
+openai_gpt-5.4-mini-2026-03-17                     0.606  0.885              0.050                0.872
+meta_llama-4-maverick-17b-128e-instruct-fp8        0.602  0.869              0.083                0.844
+meta_llama-4-scout-17b-16e-instruct                0.595  0.813              0.089                0.772
+anthropic_claude-haiku-4-5-20251001                0.594  0.886              0.044                0.872
+qwen_qwen3-235b-a22b-instruct-2507-fp8             0.590  0.852              0.072                0.839
+qwen_qwen2.5-72b-instruct-turbo                    0.588  0.827              0.117                0.800
+deepseek-ai_deepseek-v3.1                          0.584  0.840              0.100                0.833
+openai_gpt-4.1-mini-2025-04-14                     0.581  0.780              0.111                0.761
+qwen_qwen3.5-9b-thinking-disabled                  0.580  0.792              0.128                0.772
+mistralai_mistral-large-2512                       0.576  0.845              0.083                0.839
+mistralai_mistral-large-2411                       0.562  0.772              0.117                0.783
+freedomintelligence_acegpt-v2-70b-chat             0.561  0.792              0.067                0.839
+openai_gpt-4.1-nano-2025-04-14                     0.561  0.697              0.183                0.667
+allam-ai_allam-7b-instruct-preview                 0.550  0.745              0.117                0.728
+freedomintelligence_acegpt-v2-32b-chat             0.539  0.676              0.133                0.706
+inceptionai_jais-adapted-70b-chat                  0.531  0.670              0.161                0.672
+silma-ai_silma-9b-instruct-v1.0                    0.514  0.632              0.161                0.656
+freedomintelligence_acegpt-v2-8b-chat              0.512  0.599              0.183                0.600
+openai_gpt-5.4-nano-2026-03-17                     0.506  0.669              0.133                0.661
+inceptionai_jais-family-30b-16k-chat               0.498  0.632              0.150                0.639
+inceptionai_jais-adapted-13b-chat                  0.470  0.546              0.189                0.589
+qwen_qwen2.5-7b-instruct-turbo                     0.445  0.584              0.122                0.672
+inceptionai_jais-adapted-7b-chat                   0.387  0.440              0.222                0.500
+tiiuae_falcon3-10b-instruct                        0.315  0.347              0.167                0.406
+tiiuae_falcon3-7b-instruct                         0.291  0.315              0.200                0.356

@@ -3,3 +3,4 @@ instances.json
 cons_session.json
 __pycache__/
 email-drafts.md
+redux/
